@@ -9,4 +9,8 @@ export class AppController {
   blocking(@Query('cpuTimeMs') cpuTimeMs: string) {
     return this.appService.blocking(parseInt(cpuTimeMs))
   }
+  @Get('worker')
+  async worker(@Query('cpuTimeMs') cpuTimeMs: string) {
+    return this.appService.worker(parseInt(cpuTimeMs))
+  }
 }
